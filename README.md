@@ -104,8 +104,8 @@ Jellyfin, inputs and your TV's own settings.
 </p>
 <p align="center"><sub>Settings · Someone's settings</sub></p>
 
-To add someone, they approve a code from their own Jellyfin app with **Quick Connect**, so
-nobody types a password with the remote.
+To add someone, choose **Add people** next to the greeting on the home screen. They approve a code
+from their own Jellyfin app with **Quick Connect**, so nobody types a password with the remote.
 
 <p align="center">
   <img src="docs/screenshots/quick-connect.jpg" width="700" alt="Quick Connect code">
@@ -133,6 +133,7 @@ nobody types a password with the remote.
 - Several people, even on different servers
 
 **People**
+- **Add people** button on the home screen, which needs a grown-up's PIN while a child is watching
 - "Who's watching?" picker, asked again when the TV wakes up after 20 minutes away (can be turned off)
 - Optional 4-number PIN for each person
 - Child profiles: people, Jellyfin and TV settings need a grown-up's PIN
@@ -156,8 +157,8 @@ Get the latest version from the **[Releases](../../releases/latest)** page: `Cur
    *Send Files to TV* and opening it there.
 2. Press **Home** on your remote. When the TV asks which home app to use, pick **Curtain**
    and choose **Always**.
-3. To see your films, open **Settings → Jellyfin** in Curtain and sign in. To play them, also
-   install [Wholphin](https://github.com/damontecres/Wholphin).
+3. To see your films, choose **Add people** at the top left of Curtain and sign in with Jellyfin.
+   To play them, also install [Wholphin](https://github.com/damontecres/Wholphin).
 
 Some Google TV devices don't ask which home app to use, and always go back to Google's own home
 screen. On those you can still open Curtain from your apps.
