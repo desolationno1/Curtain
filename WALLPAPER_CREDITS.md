@@ -52,7 +52,7 @@ Photos from Unsplash via Lorem Picsum, used under the Unsplash License (https://
 
 ## Snow effect
 
-`app/src/main/res/raw/snow.mp4` is a 20-second seamless loop cut from
+The snowflakes, and the way they fall, are taken from the film
 "Snow overlay of snow falling softly" (https://mixkit.co/free-stock-video/snow-overlay-of-snow-falling-softly-8468/),
 used under the Mixkit Stock Video Free License (https://mixkit.co/license/#videoFree).
 

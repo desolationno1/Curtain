@@ -17,7 +17,7 @@ screen, with a separate profile for each person in the house.
 
 ## Home screen
 
-A big greeting, your apps in one tidy row, and the film or show you were last watching, with how
+A greeting with a little sun or moon that follows the time of day, your apps in one tidy row, and the film or show you were last watching, with how
 much is left. Underneath are your **Continue watching** and **Recently added movies** rows. The
 pill at the top shows the time, the date and the real weather outside, with an icon for your
 connection (Wi-Fi, Ethernet or offline).
@@ -31,7 +31,8 @@ connection (Wi-Fi, Ethernet or offline).
 ## Who's watching?
 
 Everyone gets their own Continue watching and new movies. Curtain asks who's watching when the
-TV wakes up after a while, and you can switch any time from your picture in the corner.
+TV wakes up after a while, and you can switch any time from your picture in the corner. Photos are
+saved on the TV, so everyone shows up straight away, even when your Jellyfin server is off.
 
 People can have a 4-number PIN. Mark someone as a **child** and changing people, Jellyfin and TV
 settings needs a grown-up's PIN.
@@ -72,7 +73,7 @@ Fireflies, Falling leaves, Blossom petals, or Off.
 <p align="center">
   <img src="docs/screenshots/snow.jpg" width="700" alt="Snow falling over the wallpaper">
 </p>
-<p align="center"><sub>Snow, made from real filmed snowfall</sub></p>
+<p align="center"><sub>Smooth, slow snow, made with real filmed snowflakes</sub></p>
 
 ## Photo frame and screensaver
 
@@ -116,7 +117,8 @@ from their own Jellyfin app with **Quick Connect**, so nobody types a password w
 **Home**
 - Your apps in one row, in the order you like; hold OK to move, hide or see app info
 - Time, date, live weather and network status at the top
-- Greeting that changes with the time of day ("Good morning", "Good afternoon", "Good evening")
+- Greeting that changes with the time of day ("Good morning", "Good afternoon", "Good evening"),
+  with a moving sun or moon and a soft light that passes across your name
 - Search button that suggests titles to try; without Jellyfin it opens your TV's own search
   or Google Assistant
 - **Inputs** button to switch to an HDMI device plugged into the TV
@@ -134,6 +136,7 @@ from their own Jellyfin app with **Quick Connect**, so nobody types a password w
 
 **People**
 - **Add people** button on the home screen, which needs a grown-up's PIN while a child is watching
+- Profile photos saved on the TV, so they show at once
 - "Who's watching?" picker, asked again when the TV wakes up after 20 minutes away (can be turned off)
 - Optional 4-number PIN for each person
 - Child profiles: people, Jellyfin and TV settings need a grown-up's PIN
@@ -183,7 +186,7 @@ Found a bug or have an idea? Open an [issue](../../issues).
   [Unsplash License](https://unsplash.com/license). Each photo's photographer is shown on the photo
   frame; the full list is in [WALLPAPER_CREDITS.md](WALLPAPER_CREDITS.md).
 - Weather data by [Open-Meteo.com](https://open-meteo.com/) (CC BY 4.0).
-- Snow video from [Mixkit](https://mixkit.co) (Mixkit Stock Video Free License).
+- Snowflakes from a film by [Mixkit](https://mixkit.co) (Mixkit Stock Video Free License).
 - Font: [Outfit](https://github.com/Outfitio/Outfit-Fonts) (SIL Open Font License 1.1).
 - Jellyfin is a trademark of its owners; Curtain is an independent app and isn't made by the
   Jellyfin project.
