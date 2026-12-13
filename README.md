@@ -18,7 +18,8 @@ screen, with a separate profile for each person in the house.
 ## Home screen
 
 A greeting with a little sun or moon that follows the time of day, your apps in one tidy row, and the film or show you were last watching, with how
-much is left. Underneath are your **Continue watching** and **Recently added movies** rows. The
+much is left. Underneath are your **Continue watching** and **Recently added movies** rows,
+each with its own small moving icon. The
 pill at the top shows the time, the date and the real weather outside, with an icon for your
 connection (Wi-Fi, Ethernet or offline).
 
@@ -151,22 +152,10 @@ from their own Jellyfin app with **Quick Connect**, so nobody types a password w
 - Photo credit shown on the photo frame
 - Clean [Outfit](https://github.com/Outfitio/Outfit-Fonts) font throughout
 
-## Download
+## Getting Curtain
 
-Get the latest version from the **[Releases](../../releases/latest)** page: `Curtain-vX.apk`.
-
-1. Install it on your TV, for example with [ADB](https://developer.android.com/tools/adb)
-   (`adb install Curtain-vX.apk`) or by sending the APK to a file manager app such as
-   *Send Files to TV* and opening it there.
-2. Press **Home** on your remote. When the TV asks which home app to use, pick **Curtain**
-   and choose **Always**.
-3. To see your films, choose **Add people** at the top left of Curtain and sign in with Jellyfin.
-   To play them, also install [Wholphin](https://github.com/damontecres/Wholphin).
-
-Some Google TV devices don't ask which home app to use, and always go back to Google's own home
-screen. On those you can still open Curtain from your apps.
-
-Only download Curtain from this page. Copies from anywhere else may have been tampered with.
+Curtain isn't available to download at the moment. What changed in each version is on the
+**[Releases](../../releases)** page.
 
 Found a bug or have an idea? Open an [issue](../../issues).
 
