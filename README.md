@@ -142,7 +142,7 @@ from their own Jellyfin app with **Quick Connect**, so nobody types a password w
 - Child profiles: people, Jellyfin and TV settings need a grown-up's PIN
 
 **Looks**
-- 45 photo wallpapers, a new one each day; choose which ones are on
+- 45 photo wallpapers, nearly all in 4K, with a new one each day; choose which ones are on
 - Night wallpapers: dusk and night photos after sunset
 - Weather effects: Auto, Match wallpaper, Snow, Rain, Sunlight dust, Fireflies, Falling leaves,
   Blossom petals or Off

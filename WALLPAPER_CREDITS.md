@@ -6,7 +6,7 @@ Photos from Unsplash via Lorem Picsum, used under the Unsplash License (https://
 |---|---|---|
 | wp_547.webp | Tomasz Paciorek | https://unsplash.com/photos/rMwCJs4Pcw0 |
 | wp_1043.webp | Christian Joudrey | https://unsplash.com/photos/mWRR1xj95hg |
-| wp_982.webp | Frances Gunn | https://unsplash.com/photos/T8gIOL3_sdI |
+| wp_932.webp | Vadim Sherbakov | https://unsplash.com/photos/NQSWvyVRIJk |
 | wp_984.webp | Sylvain Guiheneuc | https://unsplash.com/photos/hIMdKs_0cSE |
 | wp_1016.webp | Philippe Wuyts | https://unsplash.com/photos/_h7aBovKia4 |
 | wp_1039.webp | Andrew Coelho | https://unsplash.com/photos/VB-w_3dnyvI |
