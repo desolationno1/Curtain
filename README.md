@@ -4,6 +4,8 @@
 
 <h1 align="center">Curtain</h1>
 
+<p align="center"><b>Coming soon to Google Play.</b> The store link will be added here.</p>
+
 A calm, good-looking home screen for Android TV and Google TV. Your apps sit on a beautiful photo
 that changes every day, with gentle weather drifting over it. If you have a
 [Jellyfin](https://jellyfin.org) server, Curtain puts what you're watching right on the home
@@ -154,8 +156,8 @@ from their own Jellyfin app with **Quick Connect**, so nobody types a password w
 
 ## Getting Curtain
 
-Curtain isn't available to download at the moment. What changed in each version is on the
-**[Releases](../../releases)** page.
+**Coming soon to Google Play.** The store link will be added here. Until then, there's nothing to
+download. What changed in each version is on the **[Releases](../../releases)** page.
 
 Found a bug or have an idea? Open an [issue](../../issues).
 
